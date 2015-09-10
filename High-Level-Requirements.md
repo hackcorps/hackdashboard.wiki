@@ -1,10 +1,27 @@
-## Users should be able to log in
-Each account should belong to an organization
+## Auth
+Each user account should belong to an organization
 
-## Users should be able to change their password
-To start, there won't be a signup page, so we'll be sending them a temporary password and asking them to change it
+* **Users should be able to log in**
+  * Endpoint
+  * View
+* **Users should bea ble to change their password**
+  * To start, there won't be a signup page, so we'll be sending them a temporary password and asking them to change it
+  * Endpoint
+  * View
 
-## We should be able to create organizations and user accounts
+
+## Account management
+* **We should be able to create and edit accounts**
+  * To start, users won't be able to make their own accounts, we'll make accounts for them.
+  * Accounts should have the following:
+    * Email
+    * Name (first / last all as one string)
+    * Organization ID
+    * Password hash
+* **We should be able to create and edit organizations**
+  * In the future we'll have RBAC, so we want to start tying everything to organizations from the start
+  * Organizations should have the following:
+    * Name
 
 ## Users should be able to see a list of standup updates, grouped by day.
 1. Each day should show the update summary, and the updates for each team member. The summary should be emphasized.
