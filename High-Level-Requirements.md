@@ -3,11 +3,9 @@ Each user account should belong to an organization
 
 * **Users should be able to log in**
   * Endpoint
-  * View
 * **Users should bea ble to change their password**
   * To start, there won't be a signup page, so we'll be sending them a temporary password and asking them to change it
   * Endpoint
-  * View
 
 
 ## Account management
