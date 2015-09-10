@@ -23,7 +23,36 @@ Each user account should belong to an organization
   * Organizations should have the following:
     * Name
 
-## Users should be able to see a list of standup updates, grouped by day.
+## Updates and Milestones
+We'll handle editing updates, team members, and milestones through an admin dashboard.
+
+* **We should be able to create and edit team members**
+  * Team members should have:
+    * First Name
+    * Last Name
+    * Organization ID ("Team member" is the relationship between a developer and an organization)
+    * Cost per month
+* **We should be able to create and edit standup updates**
+ * Updates should have:
+    * Team member ID
+    * Organization ID
+    * Date (This shouldn't be auto generated, but explicitly set when creating the update)
+    * Update text
+    * Milestone ID
+* **We should be able to create and edit standup summaries**
+  * Standup summaries should have:
+    * Organization ID
+    * Date
+    * Summary text
+* **We should be able to create and edit milestones**
+  * Milestones should have:
+    * Organization ID
+    * Name
+    * Percent complete
+    * Date started
+    * Due date
+
+
 1. Each day should show the update summary, and the updates for each team member. The summary should be emphasized.
 2. The list should be paginated, showing updates for the last 30 days
 3. The list should be in reverse-chronological order
