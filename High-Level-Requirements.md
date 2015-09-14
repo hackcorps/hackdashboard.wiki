@@ -49,17 +49,7 @@ We'll handle editing updates, team members, and milestones through an admin dash
     * Percent complete
     * Date started
     * Due date
-
-
-1. Each day should show the update summary, and the updates for each team member. The summary should be emphasized.
-2. The list should be paginated, showing updates for the last 30 days
-3. The list should be in reverse-chronological order
-
-## Users should be able to see a list of milestones for the organization
-Milestones should have an order, that we can set. They should be shown in that order.
-
-## Users should be able to see completion percentage for each milestone
-Milestones at 100% should have some special styling
-
-## Users should be able to see total cost of each miletsone so far
-We'll tie each standup update to a milestone, and use the number of days a team member had updates for a milestone to calculate total cost.
+    * Ordinal value (just for ordering on the front-end)
+* **Users should be able to see a list of milestones for the organization**
+* **Users should be able to see a list of standup summaries by day**
+* **Users should be able to see a list of standup updates by day**
