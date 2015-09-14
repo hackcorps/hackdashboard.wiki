@@ -1,7 +1,3 @@
-Below are the requirements to create the features shown in the following diagram:
-
-
-
 ## Auth
 Each user account should belong to an organization
 
