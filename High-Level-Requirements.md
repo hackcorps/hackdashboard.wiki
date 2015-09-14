@@ -1,11 +1,17 @@
+Below are the requirements to create the features shown in the following diagram:
+
+
+
 ## Auth
 Each user account should belong to an organization
 
 * **Users should be able to log in**
   * Endpoint
-* **Users should bea ble to change their password**
+  * Login modal
+* **Users should be able to change their password**
   * To start, there won't be a signup page, so we'll be sending them a temporary password and asking them to change it
   * Endpoint
+  * Change password modal
 
 
 ## Account management
