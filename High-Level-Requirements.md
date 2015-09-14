@@ -1,3 +1,5 @@
+![](https://cloud.githubusercontent.com/assets/1865099/9855968/9da3355e-5ac6-11e5-9fcf-ac3c6a3fb18c.png)
+
 ## Auth
 Each user account should belong to an organization
 
